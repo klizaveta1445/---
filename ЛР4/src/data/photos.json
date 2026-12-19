@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "src": "https://picsum.photos/id/1015/600/400",
+    "title": "Каньон",
+    "text": "Река, которая нашла дорогу между скал.",
+    "category": "nature",
+    "author": "Крош",
+    "date": "12.05.2025"
+  },
+  {
+    "id": 2,
+    "src": "https://picsum.photos/id/1018/600/400",
+    "title": "Горная долина",
+    "text": "Утренний туман над горами.",
+    "category": "nature",
+    "author": "Ёжик",
+    "date": "03.06.2025"
+  },
+  {
+    "id": 3,
+    "src": "https://picsum.photos/id/237/600/400",
+    "title": "Чёрный щенок",
+    "text": "Самый любопытный житель двора.",
+    "category": "animals",
+    "author": "Нюша",
+    "date": "21.06.2025"
+  },
+  {
+    "id": 4,
+    "src": "https://picsum.photos/id/1025/600/400",
+    "title": "Мопс в одеяле",
+    "text": "Тёплый уголок для отдыха.",
+    "category": "animals",
+    "author": "Бараш",
+    "date": "08.07.2025"
+  },
+  {
+    "id": 5,
+    "src": "https://picsum.photos/id/1074/600/400",
+    "title": "Лев на отдыхе",
+    "text": "Король саванны в послеобеденный час.",
+    "category": "animals",
+    "author": "Лосяш",
+    "date": "15.07.2025"
+  }
+]
